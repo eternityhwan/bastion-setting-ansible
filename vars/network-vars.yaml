@@ -1,0 +1,10 @@
+---
+network_connection: setting-test
+network_con_name: bastion-test
+
+bastion_ip: 192.168.120.10
+network_prefix: 24
+network_gateway: 192.168.120.1
+network_dns: 192.168.120.10
+
+domain: nongachongongsa-test.poc
